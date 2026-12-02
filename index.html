@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6547e8"><meta name="description" content="Bloosh؛ هر روز یک قدم به انگلیسی روان نزدیک‌تر شو.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>Bloosh | یادگیری انگلیسی</title>
+</head>
+<body>
+<header class="top">
+  <div><div class="brand">bloosh<span>.</span></div><div class="tag">هر روز یک قدم جلوتر ✨</div></div>
+  <div class="avatar">B</div>
+</header>
+<main>
+<section class="welcome">
+  <div class="eyebrow">مسیر یادگیری تو</div><h1>سلام! آماده‌ای انگلیسی یاد بگیری؟</h1>
+  <p>با تمرین‌های کوتاه و کاربردی، قدم‌به‌قدم پیش برو.</p>
+  <div class="stats"><div><b>۳</b><small>روز پیاپی</small></div><div><b id="xp">۱۲۰</b><small>امتیاز XP</small></div><div><b>A1</b><small>سطح فعلی</small></div></div>
+</section>
+<section class="daily card">
+ <div class="section-head"><h2>هدف امروز</h2><strong id="progressLabel">۱ از ۳ فعالیت</strong></div>
+ <div class="progress"><i id="progressBar"></i></div><p class="muted">هر روز ۱۰ دقیقه تمرین، تفاوت بزرگی می‌سازد.</p>
+</section>
+<section class="lesson card">
+ <div class="lesson-icon">👋</div><div class="lesson-copy"><span class="pill">درس پیشنهادی · A1</span><h2>سلام و احوال‌پرسی</h2><p class="muted">۵ دقیقه · مناسب مبتدی‌ها</p></div>
+ <button class="primary" id="startLesson">شروع درس</button>
+</section>
+<section class="phrase">
+ <div class="phrase-top"><span>جمله امروز</span><button class="sound" id="speak" aria-label="شنیدن تلفظ">🔊</button></div>
+ <div class="english">How are you?</div><div class="persian">حالت چطوره؟</div><small>تلفظ تقریبی: هاو آر یو؟</small>
+</section>
+<section class="card vocab">
+ <div class="section-head"><h2>مرور سریع لغات</h2><span class="pill">۵ واژه</span></div>
+ <div id="wordList"></div>
+</section>
+</main>
+<nav class="bottom">
+ <button class="active" data-tab="home">⌂<small>خانه</small></button>
+ <button data-tab="path">◉<small>مسیر</small></button>
+ <button data-tab="words">▤<small>لغات</small></button>
+ <button data-tab="profile">◎<small>پروفایل</small></button>
+</nav>
+<div class="modal hidden" id="lessonModal">
+ <div class="sheet">
+  <button class="close" id="closeLesson">✕</button><div class="pill">درس ۱ · واژگان پایه</div>
+  <div class="question">معنی این کلمه چیست؟</div><div class="bigword">Hello</div><div class="muted center">تلفظ: هِلو</div>
+  <div id="answers" class="answers"></div><div id="feedback" class="feedback" aria-live="polite"></div>
+  <button class="primary full" id="checkAnswer" disabled>بررسی پاسخ</button>
+ </div>
+</div>
+<script src="app.js"></script>
+</body></html>
